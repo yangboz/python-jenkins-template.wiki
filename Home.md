@@ -22,7 +22,8 @@ sloccount --duplicates --wide --details FILE > sloccount.sc
 
 CloneDigger: http://clonedigger.sourceforge.net/
 
-C:\Anacoda\Scripts\clonedigger.exe ./directory --output=cpd.xml
+C:\Anacoda\Scripts\clonedigger.exe ./dir --output=cpd.xml
 
 PyFlakes: https://pypi.python.org/pypi/pyflakes
 
+pyflakes ./dir >pyflakes.report
